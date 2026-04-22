@@ -1,6 +1,6 @@
-# 🎨 VANGOH Transformer
+# 🎨 VAN GOGH Transformer
 
-VANGOH Transformer is an AI-powered image-to-image application that transforms standard portraits into masterpieces using a specialized LoRA for Stable Diffusion XL.
+Vincent Van Gogh Transformer is an AI-powered image-to-image application that transforms standard portraits into masterpieces using a specialized LoRA for Stable Diffusion XL.
 
 
 # Examples
